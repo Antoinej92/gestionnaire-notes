@@ -36,6 +36,23 @@ while True:
         else:
             print("Aucune note enregistree.")
 
+    elif choix == "5":
+        if notes:
+            moyenne = sum(notes) / len(notes)
+
+            if moyenne >= 16:
+                print("Mention : Tres bien")
+            elif moyenne >= 14:
+                print("Mention : Bien")
+            elif moyenne >= 12:
+                print("Mention : Assez bien")
+            elif moyenne >= 10:
+                print("Mention : Passable")
+            else:
+                print("Mention : Insuffisant")
+        else:
+            print("Aucune note enregistree.")
+
     elif choix == "6":
         print("Au revoir !")
         break
