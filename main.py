@@ -15,12 +15,23 @@ while True:
     choix = input("Votre choix : ")
 
     if choix == "1":
-        note = float(input("Entrez une note : "))
-        notes.append(note)
-        print("Note ajoutee !")
+        try:
+            note = float(input("Entrez une note sur 20 : ").replace(",", "."))
+
+            if 0 <= note <= 20:
+                notes.append(note)
+                print("Note ajoutee !")
+            else:
+                print("Erreur : la note doit etre comprise entre 0 et 20.")
+
+        except ValueError:
+            print("Erreur : veuillez entrer un nombre valide.")
 
     elif choix == "2":
-        print("Liste des notes :", notes)
+        if notes:
+            print("Liste des notes :", notes)
+        else:
+            print("Aucune note enregistree.")
 
     elif choix == "3":
         if notes:
@@ -58,4 +69,4 @@ while True:
         break
 
     else:
-        print("Option non disponible.")
+        print("Erreur : veuillez choisir une option entre 1 et 6.")
