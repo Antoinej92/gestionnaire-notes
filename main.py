@@ -29,6 +29,13 @@ while True:
         else:
             print("Aucune note enregistree.")
 
+    elif choix == "4":
+        if notes:
+            print("Note minimale :", min(notes))
+            print("Note maximale :", max(notes))
+        else:
+            print("Aucune note enregistree.")
+
     elif choix == "6":
         print("Au revoir !")
         break
