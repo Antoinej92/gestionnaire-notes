@@ -22,6 +22,13 @@ while True:
     elif choix == "2":
         print("Liste des notes :", notes)
 
+    elif choix == "3":
+        if notes:
+            moyenne = sum(notes) / len(notes)
+            print(f"Moyenne : {moyenne:.2f}/20")
+        else:
+            print("Aucune note enregistree.")
+
     elif choix == "6":
         print("Au revoir !")
         break
