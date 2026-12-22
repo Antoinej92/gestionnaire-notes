@@ -84,7 +84,7 @@ du projet et exécuter la commande suivante :
 
 ```bash
 
-python main.py
+python src/main.py
 
 ```
 
