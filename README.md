@@ -126,13 +126,9 @@ du programme.
 
 
 
-Ce projet m'a permis de développer un programme fonctionnel
+Grâce à ce projet, j'ai réussi à écrire un programme Python qui fonctionne,
 
-en Python et de découvrir les principales commandes Git,
+et j'ai appris à me servir des commandes Git de base : git clone, git status, git add, git commit et git push.
 
-notamment git clone, git status, git add, git commit et git push.
-
-L'utilisation de GitHub permet de conserver un historique
-
-des modifications du projet.
+GitHub m'a aussi permis de garder une trace de toutes les modifications apportées au projet au fil du temps.
 
